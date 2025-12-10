@@ -1,0 +1,50 @@
+[
+    {
+      "id": 1,
+      "name": "Dr. Lucy Wanjiru",
+      "specialization": "Small Animal Care",
+      "experience": "4 years",
+      "location": "Nyeri Town",
+      "phone": "+254712345678",
+      "about": "Dedicated veterinary doctor specializing in dogs and cats. Passionate about animal welfare and pet health education.",
+      "services": [
+        "Vaccination",
+        "General Checkup",
+        "Spay & Neuter",
+        "Pet Nutrition Advice"
+      ],
+      "avatar": "../assets/images/default-avatar.png"
+    },
+    {
+      "id": 2,
+      "name": "Dr. Kelvin Njoroge",
+      "specialization": "Farm & Large Animal Care",
+      "experience": "7 years",
+      "location": "Karatina",
+      "phone": "+254798123456",
+      "about": "Expert in livestock health and farm productivity. Regular farm visits across Nyeri County.",
+      "services": [
+        "Deworming",
+        "Disease Diagnosis",
+        "Livestock Treatment",
+        "Farm Consultation"
+      ],
+      "avatar": "../assets/images/default-avatar.png"
+    },
+    {
+      "id": 3,
+      "name": "Dr. Mercy M.",
+      "specialization": "Emergency & Surgery",
+      "experience": "6 years",
+      "location": "Othaya",
+      "phone": "+254700112233",
+      "about": "Experienced in emergency cases and small animal surgery. Available for urgent care in Nyeri county.",
+      "services": [
+        "Emergency Care",
+        "Minor Surgery",
+        "Wound Management"
+      ],
+      "avatar": "../assets/images/default-avatar.png"
+    }
+  ]
+  
